@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dfe3e8;
+}
+
+.loader {
+    display: flex;
+    gap: 14px;
+}
+
+.dot {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    animation: bounce 0.8s infinite ease-in-out;
+}
+
+.blue {
+    background: #2196F3;
+    animation-delay: 0s;
+}
+
+.red {
+    background: #f44336;
+    animation-delay: 0.15s;
+}
+
+.yellow {
+    background: #FFC107;
+    animation-delay: 0.3s;
+}
+
+.green {
+    background: #4CAF50;
+    animation-delay: 0.45s;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+}
